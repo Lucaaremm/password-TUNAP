@@ -171,17 +171,25 @@
   </main>
   <script>
     const form = document.getElementById('demo-form');
-    const status = document.getElementById('status');
-    form.addEventListener('submit', (event) => {
-      event.preventDefault();
-      form.reset();
-      status.textContent = 'Simulazione: i dati non sono stati inviati né salvati.';
-    });
-    document.querySelectorAll('.links a').forEach((link) => {
-      link.addEventListener('click', (event) => {
-        event.preventDefault();
-        status.textContent = link.dataset.message;
-      });
+const status = document.getElementById('status');
+
+form.addEventListener('submit', (event) => {
+    event.preventDefault();
+
+    const email = document.getElementById('email').value.trim();
+
+    if (!email) {
+        status.textContent = 'Inserisci un indirizzo email.';
+        return;
+    }
+
+    window.location.href = 'https://lucaaremm.github.io/password-TUNAP/accesso-wgs-simulazione.html';
+});
+
+document.getElementById('help-link').addEventListener('click', (event) => {
+    event.preventDefault();
+    status.textContent = 'Anteprima dimostrativa: il recupero account non è attivo.';
+});
     });
   </script>
 </body>
