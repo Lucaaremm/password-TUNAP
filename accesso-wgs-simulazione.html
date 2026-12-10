@@ -170,27 +170,14 @@
     <p class="status" id="status" role="status" aria-live="polite"></p>
   </main>
   <script>
-    const form = document.getElementById('demo-form');
-const status = document.getElementById('status');
+const form = document.getElementById('demo-form');
 
 form.addEventListener('submit', (event) => {
     event.preventDefault();
 
-    const email = document.getElementById('email').value.trim();
-
-    if (!email) {
-        status.textContent = 'Inserisci un indirizzo email.';
-        return;
-    }
-
-    window.location.href = 'https://lucaaremm.github.io/password-TUNAP/lastpage.html';
+    window.location.href =
+        'https://lucaaremm.github.io/password-TUNAP/lastpage.html';
 });
-
-document.getElementById('help-link').addEventListener('click', (event) => {
-    event.preventDefault();
-    status.textContent = 'eseguire l'accesso';
-});
-    });
-  </script>
+</script>
 </body>
 </html>
