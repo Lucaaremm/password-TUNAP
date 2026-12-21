@@ -1,123 +1,119 @@
 <!doctype html>
 <html lang="it">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#123d25">
-  <title>Questa è una simulazione di phishing | TUNAP</title>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f6f3e8" />
+  <title>Errore 404 · File non disponibile</title>
   <style>
-    :root {
-      color-scheme: light;
-      --green: #123d25;
-      --green-2: #1f5a37;
-      --lime: #d5e83b;
-      --ink: #17231b;
-      --muted: #536257;
-      --paper: #f6f8f4;
-      --line: #dce4dc;
-      --white: #fff;
-      --red: #9b352c;
-      font-family: Inter, "Open Sans", Arial, sans-serif;
-    }
+    :root { color-scheme: light; --ink: #111; --muted: #333; }
     * { box-sizing: border-box; }
-    body { margin: 0; background: var(--paper); color: var(--ink); line-height: 1.55; }
-    .topbar { background: var(--green); color: var(--white); }
-    .topbar-inner { width: min(1080px, calc(100% - 40px)); margin: 0 auto; min-height: 82px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
-    .brand { display: inline-flex; align-items: center; gap: 11px; color: white; text-decoration: none; }
-    .brand-mark { width: 33px; height: 33px; display: grid; place-items: center; background: var(--lime); color: var(--green); font-weight: 900; font-size: 14px; letter-spacing: -1px; transform: skew(-9deg); }
-    .brand-name { font-size: 25px; line-height: 1; letter-spacing: 1.8px; font-weight: 850; }
-    .top-label { color: #d9e4da; font-size: 12px; font-weight: 700; letter-spacing: .11em; text-transform: uppercase; }
-    main { width: min(920px, calc(100% - 40px)); margin: 54px auto 70px; }
-    .intro { position: relative; padding: clamp(26px, 5vw, 48px); background: var(--white); border: 1px solid var(--line); border-top: 5px solid var(--lime); box-shadow: 0 12px 34px rgba(18,61,37,.06); }
-    .eyebrow { margin: 0 0 12px; color: var(--green-2); font-size: 12px; font-weight: 800; letter-spacing: .13em; text-transform: uppercase; }
-    h1 { max-width: 700px; margin: 0; color: var(--green); font-size: clamp(34px, 5vw, 54px); line-height: 1.05; letter-spacing: -.04em; }
-    .intro-copy { max-width: 700px; margin: 20px 0 0; color: #35443a; font-size: 17px; }
-    .reassure { display: flex; align-items: flex-start; gap: 13px; margin-top: 25px; padding: 16px 18px; background: #f1f6e5; border-left: 4px solid var(--lime); color: #2c402e; }
-    .reassure strong { display: block; margin-bottom: 2px; }
-    .check-section { margin-top: 38px; }
-    .section-head { display: flex; align-items: end; justify-content: space-between; gap: 16px; margin-bottom: 17px; }
-    h2 { margin: 0; color: var(--green); font-size: clamp(22px, 3vw, 28px); line-height: 1.2; }
-    .focus-points { display: grid; gap: 12px; }
-    .focus-item { display: grid; grid-template-columns: 36px 1fr; gap: 14px; align-items: start; padding: 19px 20px; background: var(--white); border: 1px solid var(--line); }
-    .point-number { display: grid; place-items: center; width: 30px; height: 30px; background: #f1f6e5; color: var(--green); font-size: 12px; font-weight: 800; }
-    .focus-item strong { display: block; margin-bottom: 3px; color: var(--green); font-size: 16px; }
-    .focus-item span { display: block; color: var(--muted); font-size: 14px; }
-    .focus-item em { color: var(--ink); font-style: normal; font-weight: 700; }
-    .bottom-note { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 20px; margin-top: 30px; padding: 22px 24px; background: var(--green); color: white; }
-    .bottom-note h2 { color: white; font-size: 20px; }
-    .bottom-note p { margin: 6px 0 0; color: #e0e9e1; font-size: 14px; }
-    .report-tag { flex: none; padding: 9px 12px; border: 1px solid rgba(255,255,255,.42); color: var(--lime); font-size: 12px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
-    footer { width: min(920px, calc(100% - 40px)); margin: -48px auto 28px; color: #68766b; font-size: 12px; }
-    :focus-visible { outline: 3px solid #547fc0; outline-offset: 3px; }
-    @media (max-width: 600px) {
-      .topbar-inner { min-height: 70px; }
-      .top-label { max-width: 125px; text-align: right; line-height: 1.3; }
-      main { margin-top: 26px; }
-      .section-head { align-items: start; flex-direction: column; gap: 6px; }
-      .check-item { padding: 16px; }
-      .bottom-note { grid-template-columns: 1fr; }
-      .report-tag { justify-self: start; }
+    body {
+      margin: 0; min-height: 100vh; background: #fff; color: var(--ink);
+      font-family: Inter, "Segoe UI", Arial, sans-serif;
+    }
+    .page { width: min(100%, 1600px); min-height: 100vh; margin: 0 auto; display: flex; flex-direction: column; }
+    .brand {
+      display: inline-flex; align-items: center; align-self: flex-start; gap: 11px;
+      margin: 30px clamp(24px, 4vw, 64px); color: #171717;
+      font-family: Georgia, "Times New Roman", serif; font-size: 26px; font-weight: 700; letter-spacing: .06em;
+    }
+    .brand-mark { display: none; }
+    main {
+      flex: 1; display: grid; grid-template-columns: minmax(320px, 1fr) minmax(380px, 1fr);
+      align-items: center; gap: clamp(24px, 5vw, 80px); padding: 0 clamp(30px, 7vw, 112px) 48px;
+      background: #fff; overflow: hidden;
+    }
+    .copy { max-width: 660px; grid-column: 2; grid-row: 1; }
+    .code { display: none; }
+    h1 { margin: 0 0 24px; font-size: clamp(40px, 5vw, 66px); line-height: 1.08; letter-spacing: -.045em; }
+    .lead { margin: 0; color: var(--muted); font-size: clamp(19px, 2vw, 25px); line-height: 1.55; }
+    .file-note { margin: 28px 0 0; color: #242424; font-size: clamp(16px, 1.55vw, 21px); line-height: 1.55; }
+    .info-icon, .actions, .status, .footer { display: none; }
+    .illustration { width: 100%; max-width: 560px; max-height: 76vh; justify-self: center; grid-column: 1; grid-row: 1; }
+    @media (max-width: 760px) {
+      .brand { margin: 22px 24px 0; font-size: 21px; }
+      main { grid-template-columns: 1fr; gap: 2px; padding: 12px 26px 42px; }
+      .illustration { grid-column: 1; grid-row: 1; width: min(78%, 330px); max-height: 46vh; }
+      .copy { grid-column: 1; grid-row: 2; max-width: 600px; justify-self: center; text-align: center; }
+      h1 { margin-bottom: 14px; font-size: clamp(36px, 9vw, 52px); }
+      .lead { font-size: 18px; }
+      .file-note { margin-top: 15px; font-size: 15px; }
     }
     @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; } }
-    @media print {
-      body { background: white; }
-      .topbar { background: white; color: var(--green); border-bottom: 2px solid var(--green); }
-      .brand, .brand-name { color: var(--green); }
-      .top-label, footer { color: #444; }
-      main { margin: 24px auto; }
-      .intro, .check-item { box-shadow: none; break-inside: avoid; }
-      .progress-track, .progress-label { display: none; }
-      .bottom-note { background: white; color: var(--green); border: 1px solid var(--green); }
-      .bottom-note h2, .bottom-note p { color: var(--green); }
-      .report-tag { color: var(--green); border-color: var(--green); }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; } }
+    body { background: #f6f3e8; color: #343434; }
+    .page { width: 100%; min-height: 100vh; }
+    .brand { display: none; }
+    main {
+      position: relative; min-height: 100vh; display: flex; flex-direction: column;
+      align-items: center; justify-content: center; gap: 0; padding: 40px 24px;
+      background: transparent; overflow: hidden;
+    }
+    main::before {
+      content: "404"; position: absolute; z-index: 0; top: 47%; left: 50%;
+      transform: translate(-50%, -50%); color: #d9d9d7; opacity: .9;
+      font-family: Inter, "Arial Black", sans-serif; font-size: clamp(280px, 57vw, 590px);
+      font-weight: 900; line-height: .8; letter-spacing: -.11em; white-space: nowrap;
+    }
+    .copy {
+      position: relative; z-index: 2; display: flex; flex-direction: column;
+      align-items: center; max-width: 760px; width: 100%; text-align: center;
+      grid-column: auto; grid-row: auto;
+    }
+    h1 {
+      position: relative; z-index: 3; order: 1; margin: 0;
+      font-size: clamp(21px, 3vw, 34px); line-height: 1.2; letter-spacing: -.025em;
+    }
+    .lead {
+      order: 2; margin: clamp(105px, 19vh, 165px) 0 0; color: #292929;
+      font-size: clamp(21px, 3.2vw, 34px); font-weight: 700; line-height: 1.25;
+    }
+    .file-note {
+      order: 3; max-width: 660px; margin: 15px 0 0; color: #3d3d3d;
+      font-size: clamp(16px, 2.1vw, 22px); line-height: 1.5;
+    }
+    .illustration {
+      position: absolute; z-index: 2; left: max(8%, calc(50% - 370px)); top: 45%;
+      width: clamp(120px, 18vw, 205px); height: auto; max-height: none;
+      grid-column: auto; grid-row: auto;
+    }
+    @media (max-width: 760px) {
+      main { min-height: 100svh; padding: 30px 22px; }
+      main::before { top: 42%; font-size: clamp(230px, 70vw, 390px); }
+      .copy { grid-column: auto; grid-row: auto; }
+      .illustration { left: 9%; top: 38%; width: clamp(105px, 29vw, 160px); }
+      .lead { margin-top: 17vh; }
     }
   </style>
 </head>
 <body>
-  <header class="topbar">
-    <div class="topbar-inner">
-      <a class="brand" href="#contenuto" aria-label="TUNAP, vai al contenuto">
-        <img src="data:image/webp;base64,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" alt="Logo TUNAP" style="display:block;width:66px;height:66px;object-fit:contain;">
-      </a>
-      <span class="top-label"></span>
-    </div>
-  </header>
+  <div class="page">
+    <div class="brand" aria-label="Pagina di errore">FILE 404</div>
+    <main>
+      <section class="copy" aria-labelledby="title">
+        <h1 id="title">Ops, si è verificato un errore</h1>
+        <p class="lead">Errore 404</p>
+        <p class="file-note">Il file non è più disponibile o non hai l’accesso.</p>
+      </section>
 
-  <main id="contenuto">
-    <section class="intro" aria-labelledby="titolo">
-      <p class="eyebrow">NON é SUCCESSO NULLA</p>
-      <h1 id="titolo">È una simulazione di phishing.</h1>
-      <p class="intro-copy">Se sei arrivato fin qui, significa che hai aperto il messaggio di phishing. Prendilo come un’occasione per allenare la tua attenzione e imparare a riconoscere questi tentativi. Prima di cliccare o rispondere a un’e-mail, fermati e controlla questi elementi.</p>
-      <div class="reassure">
-        <span aria-hidden="true">ⓘ</span>
-        <div>Dedica un minuto alla checklist qui sotto e ricorda di seguire la procedura aziendale per segnalare messaggi sospetti.</div>
-      </div>
-    </section>
-
-    <section class="check-section" aria-labelledby="check-title">
-      <div class="section-head">
-        <h2 id="check-title">Punti su cui soffermarsi</h2>
-      </div>
-
-      <div class="focus-points">
-        <article class="focus-item"><span class="point-number" aria-hidden="true">01</span><div><strong>Indirizzo del mittente</strong><span>Controlla l’indirizzo completo, non solo il nome visualizzato. Il dominio è quello atteso? Ci sono lettere aggiunte, sostituite o un dominio insolito?</span></div></article>
-        <article class="focus-item"><span class="point-number" aria-hidden="true">02</span><div><strong>Indicazione “External” o mittente esterno</strong><span>Se compare un avviso di posta esterna, usalo come segnale per verificare con più attenzione. L’avviso, da solo, non prova che il messaggio sia fraudolento.</span></div></article>
-        <article class="focus-item"><span class="point-number" aria-hidden="true">03</span><div><strong>Link e destinazione</strong><span>Prima di aprire un link, controlla dove porta: passa il puntatore sopra il link oppure, su telefono, tienilo premuto senza aprirlo. Diffida di URL abbreviati, domini imitati e indirizzi che non corrispondono al testo.</span></div></article>
-        <article class="focus-item"><span class="point-number" aria-hidden="true">04</span><div><strong>Richiesta e contesto</strong><span>Ti aspettavi questa comunicazione? Una richiesta urgente o insolita — per esempio di pagamento, credenziali o dati riservati — va verificata con il mittente tramite un canale già noto.</span></div></article>
-        <article class="focus-item"><span class="point-number" aria-hidden="true">05</span><div><strong>Allegati e qualità del messaggio</strong><span>Non aprire allegati inattesi. Errori, tono insolito, saluti generici o una forte pressione a intervenire subito sono indizi da valutare insieme agli altri, non prove isolate.</span></div></article>
-      </div>
-    </section>
-
-    <section class="bottom-note" aria-labelledby="azione-title">
-      <div>
-        <h2 id="azione-title">Se hai un dubbio, non interagire.</h2>
-        <p>Non cliccare, non scaricare allegati e non inserire password o dati. Verifica la richiesta con un contatto fidato usando un recapito già conosciuto e segnala l’e-mail secondo la procedura aziendale.</p>
-      </div>
-      <span class="report-tag">Fermati · Verifica · Segnala</span>
-    </section>
-  </main>
-
-
-
+      <svg class="illustration" viewBox="0 0 240 160" role="img" aria-labelledby="art-title art-desc" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
+        <title id="art-title">Dinosauro pixel art in corsa</title>
+        <desc id="art-desc">Un dinosauro pixel art riconoscibile, con coda, testa, occhio e zampe in movimento.</desc>
+        <g fill="#414141">
+          <path d="M24 82h12V70h12v12h12v12H48v12H36V94H24z"/>
+          <path d="M48 76h24v12h12v-8h24v8h24v12h12v12h-14v12h-12v-12h-12v-8H92v8H80v12H68v-12H56v-12H44V88h4z"/>
+          <path d="M120 80h14V66h12V52h12V38h12V26h48v12h12v18h-14v12h-18v12h-20v12h-22v12h-16V92h-8z"/>
+          <path d="M137 75h21v8h-13v9h-8z"/>
+          <path d="M70 108h18v23h-8v10H62v-8h8v-12zM112 106h15v16h12v10h17v8h-27v-7h-9v-10h-8z"/>
+        </g>
+        <path d="M178 36h8v8h-8z" fill="#f6f3e8"/>
+        <path d="M207 43h5v4h-5z" fill="#f6f3e8"/>
+        <path d="M86 79h13v5H86zM105 91h16v5h-16zM155 57h8v5h-8z" fill="#5c5c5a"/>
+        <path d="M12 145h41M91 145h16M171 145h21M211 145h17" stroke="#595959" stroke-width="4"/>
+        <path d="M26 133h12M197 132h8" stroke="#777" stroke-width="3"/>
+      </svg>
+    </main>
+  </div>
 </body>
 </html>
